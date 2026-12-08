@@ -1,13 +1,13 @@
 # Nice to meet you all 🖐
-Here is Xracy's profile README and Xracy is my virtual name. I can't wait to join Github, practice my skills and communicate with students and developers all over the world!
+Here is my profile README and Xracy is my virtual name. I can't wait to be on  Github, hone my skills and communicate with students and developers all over the world!
 
 ## What I am doing now 😗
 - Majoring in mathematics as an undergraduate 🥨
 - Learning C and Python ⌨️
-- Learning how to use Python to make data analysis 💾
-- Insisting on doing exercise to keep healthy 😄
-- Drawing some paintings with hands sometimes 🖌️
-- Exploring possibilities of future as much as possible 🍉
+- Learning how to use Python for data analysis 💾
+- Exercising regularly to keep healthy 😄
+- Drawing some pictures in my free time 🖌️
+- Exploring future infinite possibilities 🍉
 
 <!--
 **Xracy31/Xracy31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
